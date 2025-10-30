@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# video files
+*.mp4
+*.mov
+
+# image
+*.jpg
+*.png
+*.jpeg
+*.tiff
+*.bmp
+*.gif
+# macOS hidden files
+._*
+.DS_Store
